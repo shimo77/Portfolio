@@ -14253,205 +14253,205 @@ Error generating stack: ` + i.message + `
   var import_react = __toESM(require_react());
 
   // src/photos/certs/itida.jpg
-  var itida_default = "./assets/KZCCRQXW.jpg";
+  var itida_default = "./KZCCRQXW.jpg";
 
   // src/photos/certs/depi-english.jpg
-  var depi_english_default = "./assets/QYLZQNM4.jpg";
+  var depi_english_default = "./QYLZQNM4.jpg";
 
   // src/photos/certs/depi-data.jpg
-  var depi_data_default = "./assets/5VIDD6KC.jpg";
+  var depi_data_default = "./5VIDD6KC.jpg";
 
   // src/photos/certs/microsoft.jpg
-  var microsoft_default = "./assets/K6VHCZB3.jpg";
+  var microsoft_default = "./K6VHCZB3.jpg";
 
   // src/photos/certs/datacamp.jpg
-  var datacamp_default = "./assets/UH7XAHSK.jpg";
+  var datacamp_default = "./UH7XAHSK.jpg";
 
   // src/photos/certs/udemy-fabric.jpg
-  var udemy_fabric_default = "./assets/QCQ6B4Y7.jpg";
+  var udemy_fabric_default = "./QCQ6B4Y7.jpg";
 
   // src/photos/certs/udemy-da.jpg
-  var udemy_da_default = "./assets/SXIRLUJ2.jpg";
+  var udemy_da_default = "./SXIRLUJ2.jpg";
 
   // src/photos/certs/ds-powerbi.jpg
-  var ds_powerbi_default = "./assets/EYYI5R3E.jpg";
+  var ds_powerbi_default = "./EYYI5R3E.jpg";
 
   // src/photos/certs/ds-reports.jpg
-  var ds_reports_default = "./assets/2VC2JHGW.jpg";
+  var ds_reports_default = "./2VC2JHGW.jpg";
 
   // src/photos/certs/ds-revenue.jpg
-  var ds_revenue_default = "./assets/MVIQHE5K.jpg";
+  var ds_revenue_default = "./MVIQHE5K.jpg";
 
   // src/photos/certs/dax.jpg
-  var dax_default = "./assets/V2C7A2QH.jpg";
+  var dax_default = "./V2C7A2QH.jpg";
 
   // src/photos/certs/datadrip.jpg
-  var datadrip_default = "./assets/VT455DCD.jpg";
+  var datadrip_default = "./VT455DCD.jpg";
 
   // src/photos/certs/truvian.jpg
-  var truvian_default = "./assets/XU4UXPSI.jpg";
+  var truvian_default = "./XU4UXPSI.jpg";
 
   // src/photos/certs/yat.jpg
-  var yat_default = "./assets/AEERRQYM.jpg";
+  var yat_default = "./AEERRQYM.jpg";
 
   // src/photos/reviews/pbi-1.jpg
-  var pbi_1_default = "./assets/P6YBMC64.jpg";
+  var pbi_1_default = "./P6YBMC64.jpg";
 
   // src/photos/reviews/pbi-2.jpg
-  var pbi_2_default = "./assets/ZRD2P74S.jpg";
+  var pbi_2_default = "./ZRD2P74S.jpg";
 
   // src/photos/reviews/pbi-3.jpg
-  var pbi_3_default = "./assets/K7P4F4A7.jpg";
+  var pbi_3_default = "./K7P4F4A7.jpg";
 
   // src/photos/reviews/hr-1.jpg
-  var hr_1_default = "./assets/MUGL37TO.jpg";
+  var hr_1_default = "./MUGL37TO.jpg";
 
   // src/photos/reviews/hr-2.jpg
-  var hr_2_default = "./assets/SGXTWFMQ.jpg";
+  var hr_2_default = "./SGXTWFMQ.jpg";
 
   // src/photos/reviews/rating.jpg
-  var rating_default = "./assets/24KIFX3A.jpg";
+  var rating_default = "./24KIFX3A.jpg";
 
   // src/photos/portrait-cutout.png
-  var portrait_cutout_default = "./assets/X2FFB7J3.png";
+  var portrait_cutout_default = "./X2FFB7J3.png";
 
   // src/files/Shaimaa-Hassan-CV.pdf
-  var Shaimaa_Hassan_CV_default = "./assets/5IQCJK3E.pdf";
+  var Shaimaa_Hassan_CV_default = "./5IQCJK3E.pdf";
 
   // src/photos/hr-pbi-1.jpg
-  var hr_pbi_1_default = "./assets/ZI2PPPWR.jpg";
+  var hr_pbi_1_default = "./ZI2PPPWR.jpg";
 
   // src/photos/hr-pbi-2.jpg
-  var hr_pbi_2_default = "./assets/NK57XZFW.jpg";
+  var hr_pbi_2_default = "./NK57XZFW.jpg";
 
   // src/photos/hr-pbi-3.jpg
-  var hr_pbi_3_default = "./assets/XB6ZKVVC.jpg";
+  var hr_pbi_3_default = "./XB6ZKVVC.jpg";
 
   // src/photos/hr-pbi-4.jpg
-  var hr_pbi_4_default = "./assets/4KHEZ2PJ.jpg";
+  var hr_pbi_4_default = "./4KHEZ2PJ.jpg";
 
   // src/photos/hr-pbi-5.jpg
-  var hr_pbi_5_default = "./assets/RXVBYNVR.jpg";
+  var hr_pbi_5_default = "./RXVBYNVR.jpg";
 
   // src/photos/hr-excel-1.jpg
-  var hr_excel_1_default = "./assets/WMK3M6I2.jpg";
+  var hr_excel_1_default = "./WMK3M6I2.jpg";
 
   // src/photos/hr-excel-2.jpg
-  var hr_excel_2_default = "./assets/YL4WMTWJ.jpg";
+  var hr_excel_2_default = "./YL4WMTWJ.jpg";
 
   // src/photos/hr-excel-3.jpg
-  var hr_excel_3_default = "./assets/BEBVWXQD.jpg";
+  var hr_excel_3_default = "./BEBVWXQD.jpg";
 
   // src/photos/hr-excel-4.jpg
-  var hr_excel_4_default = "./assets/IWMGJX3D.jpg";
+  var hr_excel_4_default = "./IWMGJX3D.jpg";
 
   // src/photos/hr-excel-5.jpg
-  var hr_excel_5_default = "./assets/J4OUNHVT.jpg";
+  var hr_excel_5_default = "./J4OUNHVT.jpg";
 
   // src/photos/hr-tableau-1.jpg
-  var hr_tableau_1_default = "./assets/BWHCGKI5.jpg";
+  var hr_tableau_1_default = "./BWHCGKI5.jpg";
 
   // src/photos/hr-tableau-2.jpg
-  var hr_tableau_2_default = "./assets/XNXN6DPA.jpg";
+  var hr_tableau_2_default = "./XNXN6DPA.jpg";
 
   // src/photos/hr-tableau-3.jpg
-  var hr_tableau_3_default = "./assets/TZQIP5YA.jpg";
+  var hr_tableau_3_default = "./TZQIP5YA.jpg";
 
   // src/photos/hr-tableau-4.jpg
-  var hr_tableau_4_default = "./assets/3M4AD7QK.jpg";
+  var hr_tableau_4_default = "./3M4AD7QK.jpg";
 
   // src/photos/hr-tableau-5.jpg
-  var hr_tableau_5_default = "./assets/26BNPGZR.jpg";
+  var hr_tableau_5_default = "./26BNPGZR.jpg";
 
   // src/photos/hr-tableau-6.jpg
-  var hr_tableau_6_default = "./assets/WPJINT25.jpg";
+  var hr_tableau_6_default = "./WPJINT25.jpg";
 
   // src/photos/hr-python-1.jpg
-  var hr_python_1_default = "./assets/NOG2E5QE.jpg";
+  var hr_python_1_default = "./NOG2E5QE.jpg";
 
   // src/photos/hr-python-2.jpg
-  var hr_python_2_default = "./assets/AF2LACYJ.jpg";
+  var hr_python_2_default = "./AF2LACYJ.jpg";
 
   // src/photos/hr-python-3.jpg
-  var hr_python_3_default = "./assets/WDE5ZXYD.jpg";
+  var hr_python_3_default = "./WDE5ZXYD.jpg";
 
   // src/photos/hr-python-4.jpg
-  var hr_python_4_default = "./assets/AOWBJ4MF.jpg";
+  var hr_python_4_default = "./AOWBJ4MF.jpg";
 
   // src/photos/hr-python-5.jpg
-  var hr_python_5_default = "./assets/U4PUA6PC.jpg";
+  var hr_python_5_default = "./U4PUA6PC.jpg";
 
   // src/photos/hr-python-6.jpg
-  var hr_python_6_default = "./assets/2CMRASC7.jpg";
+  var hr_python_6_default = "./2CMRASC7.jpg";
 
   // src/photos/hr-python-7.jpg
-  var hr_python_7_default = "./assets/G66XTWNH.jpg";
+  var hr_python_7_default = "./G66XTWNH.jpg";
 
   // src/photos/hr-python-8.jpg
-  var hr_python_8_default = "./assets/5YWNC5LL.jpg";
+  var hr_python_8_default = "./5YWNC5LL.jpg";
 
   // src/photos/hr-sql-1.jpg
-  var hr_sql_1_default = "./assets/SAZTCRIR.jpg";
+  var hr_sql_1_default = "./SAZTCRIR.jpg";
 
   // src/photos/hr-sql-2.jpg
-  var hr_sql_2_default = "./assets/LNTMOAO2.jpg";
+  var hr_sql_2_default = "./LNTMOAO2.jpg";
 
   // src/photos/hr-sql-3.jpg
-  var hr_sql_3_default = "./assets/3CRWSF6Z.jpg";
+  var hr_sql_3_default = "./3CRWSF6Z.jpg";
 
   // src/photos/hr-sql-4.jpg
-  var hr_sql_4_default = "./assets/XINA2BWX.jpg";
+  var hr_sql_4_default = "./XINA2BWX.jpg";
 
   // src/photos/hr-sql-5.jpg
-  var hr_sql_5_default = "./assets/OL7YNAFZ.jpg";
+  var hr_sql_5_default = "./OL7YNAFZ.jpg";
 
   // src/photos/hr-sql-6.jpg
-  var hr_sql_6_default = "./assets/FISYPN4P.jpg";
+  var hr_sql_6_default = "./FISYPN4P.jpg";
 
   // src/photos/hr-sql-7.jpg
-  var hr_sql_7_default = "./assets/K5F7TYNV.jpg";
+  var hr_sql_7_default = "./K5F7TYNV.jpg";
 
   // src/photos/hr-sql-8.jpg
-  var hr_sql_8_default = "./assets/WQ4APT2U.jpg";
+  var hr_sql_8_default = "./WQ4APT2U.jpg";
 
   // src/photos/hr-sql-9.jpg
-  var hr_sql_9_default = "./assets/3NXCT5H4.jpg";
+  var hr_sql_9_default = "./3NXCT5H4.jpg";
 
   // src/photos/hr-sql-10.jpg
-  var hr_sql_10_default = "./assets/GHAZTU2Y.jpg";
+  var hr_sql_10_default = "./GHAZTU2Y.jpg";
 
   // src/photos/hr-sql-11.jpg
-  var hr_sql_11_default = "./assets/GZAVLXYG.jpg";
+  var hr_sql_11_default = "./GZAVLXYG.jpg";
 
   // src/photos/retail-1.jpg
-  var retail_1_default = "./assets/H5SJYZXA.jpg";
+  var retail_1_default = "./H5SJYZXA.jpg";
 
   // src/photos/retail-2.jpg
-  var retail_2_default = "./assets/PVVOOF5T.jpg";
+  var retail_2_default = "./PVVOOF5T.jpg";
 
   // src/photos/retail-3.jpg
-  var retail_3_default = "./assets/SW7SK55X.jpg";
+  var retail_3_default = "./SW7SK55X.jpg";
 
   // src/photos/ecommerce-1.jpg
-  var ecommerce_1_default = "./assets/WYF23GIR.jpg";
+  var ecommerce_1_default = "./WYF23GIR.jpg";
 
   // src/photos/ecommerce-2.jpg
-  var ecommerce_2_default = "./assets/EAI2LY6D.jpg";
+  var ecommerce_2_default = "./EAI2LY6D.jpg";
 
   // src/photos/ecommerce-3.jpg
-  var ecommerce_3_default = "./assets/72R66SMB.jpg";
+  var ecommerce_3_default = "./72R66SMB.jpg";
 
   // src/photos/baby-1.jpg
-  var baby_1_default = "./assets/BHP24BZR.jpg";
+  var baby_1_default = "./BHP24BZR.jpg";
 
   // src/photos/baby-1-gradient.jpg
-  var baby_1_gradient_default = "./assets/FEAFBMHN.jpg";
+  var baby_1_gradient_default = "./FEAFBMHN.jpg";
 
   // src/photos/baby-2.jpg
-  var baby_2_default = "./assets/PEUCHEIF.jpg";
+  var baby_2_default = "./PEUCHEIF.jpg";
 
   // src/photos/financial-1.jpg
-  var financial_1_default = "./assets/BGYRNE3J.jpg";
+  var financial_1_default = "./BGYRNE3J.jpg";
 
   // src/App.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
