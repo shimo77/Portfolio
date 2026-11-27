@@ -14316,7 +14316,7 @@ Error generating stack: ` + i.message + `
   var portrait_cutout_default = "./X2FFB7J3.png";
 
   // src/files/Shaimaa-Hassan-CV.pdf
-  var Shaimaa_Hassan_CV_default = "./5IQCJK3E.pdf";
+  var Shaimaa_Hassan_CV_default = "./5IQCJK3E.pdf.pdf";
 
   // src/photos/hr-pbi-1.jpg
   var hr_pbi_1_default = "./ZI2PPPWR.jpg";
