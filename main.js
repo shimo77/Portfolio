@@ -14262,7 +14262,7 @@ Error generating stack: ` + i.message + `
   var depi_data_default = "./5VIDD6KC.jpg";
 
   // src/photos/certs/microsoft.jpg
-  var microsoft_default = "./K6VHCZB3.jpg";
+  var microsoft_default = "./photo_2026-12-28_16-20-10.jpg";
 
   // src/photos/certs/datacamp.jpg
   var datacamp_default = "./UH7XAHSK.jpg";
