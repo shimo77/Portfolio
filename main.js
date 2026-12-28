@@ -14711,7 +14711,7 @@ Error generating stack: ` + i.message + `
     }
   ];
   var certificates = [
-    { "title": "Microsoft Certified: Power BI Data Analyst Associate", "issuer": "Microsoft", "date": "Earned Jun 19, 2025. Expires Jun 20, 2027", "src": microsoft_default },
+    { "title": "Microsoft Certified: Power BI Data Analyst Associate", "issuer": "Microsoft", "date": "Earned Jun 19, 2025. Expires Jun 20, 2028", "src": microsoft_default },
     { "title": "ITIDA Gigs Freelance Training Program", "issuer": "ITIDA & Eyouth", "date": "Certificate of Achievement, 3-month freelance training program", "src": itida_default },
     { "title": "Business English Track, Round 2", "issuer": "Digital Egypt Pioneers Initiative (MCIT), delivered by Berlitz Egypt", "date": "Nov 2024 - May 2025", "src": depi_english_default },
     { "title": "Data Analytics: Google Data Analyst Specialist", "issuer": "Digital Egypt Pioneers Program (MCIT)", "date": "Nov 2024 - May 2025", "src": depi_data_default },
@@ -14735,7 +14735,7 @@ Error generating stack: ` + i.message + `
     { "title": "Project owner rating", "note": "Five stars on all six criteria, with comment", "src": rating_default }
   ];
   var education = [
-    { name: "Microsoft Certified: Power BI Data Analyst Associate", detail: "PL-300, earned Jun 19, 2025, expires Jun 20, 2027" },
+    { name: "Microsoft Certified: Power BI Data Analyst Associate", detail: "PL-300, earned Jun 19, 2025, expires Jun 20, 2028" },
     { name: "DEPI Trainee", detail: "Ministry of Communications & Information Technology (MCIT), 2024 - 2025" },
     { name: "SQL Server & .NET Development", detail: "YAT Education" },
     { name: "Data Analytics Bootcamp", detail: "Eyouth" },
@@ -15061,7 +15061,6 @@ Error generating stack: ` + i.message + `
           ] }),
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", { className: "nx-loc", children: "Maadi, Cairo, Egypt \xB7 engshimo77@gmail.com" })
         ] }) }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "nx-closing", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Closing, { children: "Private draft for Shaimaa's review. Every screenshot is from her own project work; metrics describe the datasets analyzed. Nothing here is published or shared." }) })
       ] }),
       viewer && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ImageDialog, { items: viewerItems, index: viewer.i, label: viewer.kind === "cert" ? "Certificate" : "Client review", onClose: () => setViewer(null), onStep: stepViewer }),
       modal && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProjectModal, { project: projects[modal.project], index: modal.shot, onClose: () => setModal(null), onStep: step })
